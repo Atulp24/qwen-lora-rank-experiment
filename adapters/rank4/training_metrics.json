@@ -1,0 +1,13 @@
+{
+    "model": "Qwen/Qwen2.5-0.5B-Instruct",
+    "lora_rank": 4,
+    "epochs": 3,
+    "learning_rate": 0.0002,
+    "training_examples": 15,
+    "training_losses": [
+        1.5634648561477662,
+        1.0759207447369894,
+        0.7323990801970164
+    ],
+    "gpu": "NVIDIA GeForce RTX 2050"
+}

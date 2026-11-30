@@ -1,0 +1,31 @@
+﻿model,question_id,question,accuracy,completeness,relevance,clarity,overall_score
+base,1,Why do machine learning models need training data?,4,3,5,4,4.0
+base,2,Explain the difference between AI and machine learning.,3,3,5,3,3.5
+base,3,What role do weights play in a neural network?,2,2,4,3,2.75
+base,4,Why is the learning rate important during model training?,3,3,5,3,3.5
+base,5,What is the purpose of an optimizer in deep learning?,3,3,5,3,3.5
+base,6,How can a model perform well on training data but poorly on new data?,4,4,5,4,4.25
+base,7,Why do Transformers use attention mechanisms?,4,4,5,4,4.25
+base,8,What happens when text is converted into tokens?,2,3,4,3,3.0
+base,9,Why is fine-tuning useful for pretrained language models?,4,3,5,4,4.0
+base,10,What is the purpose of validation data in machine learning?,3,3,5,3,3.5
+rank4,1,Why do machine learning models need training data?,4,4,5,5,4.5
+rank4,2,Explain the difference between AI and machine learning.,4,4,5,4,4.25
+rank4,3,What role do weights play in a neural network?,4,4,5,4,4.25
+rank4,4,Why is the learning rate important during model training?,3,3,5,3,3.5
+rank4,5,What is the purpose of an optimizer in deep learning?,4,3,5,4,4.0
+rank4,6,How can a model perform well on training data but poorly on new data?,3,4,5,4,4.0
+rank4,7,Why do Transformers use attention mechanisms?,4,4,5,4,4.25
+rank4,8,What happens when text is converted into tokens?,3,3,4,3,3.25
+rank4,9,Why is fine-tuning useful for pretrained language models?,4,4,5,4,4.25
+rank4,10,What is the purpose of validation data in machine learning?,4,3,5,4,4.0
+rank8,1,Why do machine learning models need training data?,4,4,5,5,4.5
+rank8,2,Explain the difference between AI and machine learning.,3,4,5,4,4.0
+rank8,3,What role do weights play in a neural network?,4,4,5,4,4.25
+rank8,4,Why is the learning rate important during model training?,3,3,5,3,3.5
+rank8,5,What is the purpose of an optimizer in deep learning?,4,3,5,4,4.0
+rank8,6,How can a model perform well on training data but poorly on new data?,4,4,5,4,4.25
+rank8,7,Why do Transformers use attention mechanisms?,4,4,5,5,4.5
+rank8,8,What happens when text is converted into tokens?,3,3,4,3,3.25
+rank8,9,Why is fine-tuning useful for pretrained language models?,4,4,5,4,4.25
+rank8,10,What is the purpose of validation data in machine learning?,4,4,5,4,4.25
